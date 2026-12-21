@@ -1,3 +1,4 @@
+<!-- Profile README: jp72924 -->
 # Jesus Perez
 
 **Full-Stack & Backend Software Developer** · Python · Django · FastAPI · PostgreSQL · Linux · AI Agents (MCP / OpenClaw)
